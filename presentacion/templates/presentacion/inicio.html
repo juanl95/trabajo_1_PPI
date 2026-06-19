@@ -1,0 +1,90 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Presentación Personal</title>
+    <link rel="stylesheet" href="{% static 'presentacion/css/estilos.css' %}">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <section class="perfil">
+            <div class="contenido">
+                <span class="etiqueta">Mi presentación personal</span>
+
+                <h1>Hola, soy <strong>Juan José López</strong></h1>
+
+                <p class="descripcion">
+                    Soy estudiante de la carrera de ingeniería en sistemas computacionales. Elegí esta carrera porque me gusta
+                    la tecnología, la programación y la manera en que los sistemas pueden ayudar
+                    a resolver problemas reales en la vida diaria.
+                </p>
+
+                <div class="botones">
+                    <a href="#sobre-mi" class="btn principal">Conocer más</a>
+                    <a href="#metas" class="btn secundario">Mis metas</a>
+                </div>
+            </div>
+
+            <div class="foto">
+                <div class="circulo">
+                    <span>JJ</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="seccion">
+            <h2>¿Por qué estudio esta carrera?</h2>
+
+            <p>
+                Estudio ingeniería en sistemas computacionales porque considero que es una carrera con muchas oportunidades.
+                Me llama la atención aprender cómo funcionan las páginas web, los programas,
+                las bases de datos y los sistemas que utilizan las empresas. Cada tema que aprendo
+                me ayuda a comprender mejor el mundo de la tecnología.
+            </p>
+        </section>
+
+        <section class="tarjetas">
+            <div class="tarjeta">
+                <h3>Mi esfuerzo</h3>
+                <p>
+                    Aunque a veces aprender programación puede ser complicado, trato de ponerle
+                    empeño, practicar y no rendirme. Sé que cada error también me ayuda a mejorar.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Mi aprendizaje</h3>
+                <p>
+                    Actualmente estoy aprendiendo Python, Django, HTML y CSS. Esta página demuestra
+                    cómo puedo crear una URL funcional y diseñar una página web dentro de Django.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Mi compromiso</h3>
+                <p>
+                    Me esfuerzo por entregar mis trabajos, aprender paso a paso y prepararme para
+                    ser un buen profesional en el área de la tecnología.
+                </p>
+            </div>
+        </section>
+
+        <section id="metas" class="seccion metas">
+            <h2>Mis metas</h2>
+
+            <div class="lista-metas">
+                <div>Aprender más sobre desarrollo web</div>
+                <div>Crear sistemas útiles y funcionales</div>
+                <div>Mejorar mis conocimientos en programación</div>
+                <div>Superarme como estudiante y futuro profesional</div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
